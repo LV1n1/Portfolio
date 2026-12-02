@@ -1,97 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="./src/css/reset.css" />
-    <link rel="stylesheet" href="./src/css/estilos.css" />
-    <link rel="stylesheet" href="./src/css/rolagem.css" />
-
-    <title>Portfólio</title>
-
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
-    
-  </head>
-  <body>
-    <main class="cartao">
-      <div class="minhas-informacoes">
-        <img src="./src/img/file.jpg" alt="foto de perfil" />
-        <h1 class="nome">Luiz Vinícius Irineu Fonseca</h1>
-        <h2 class="cargo">Desenvolvedor Back-end </h2>
-      </div>
-
-      <div class="conteudo">
-        <ul class="abas">
-          <li class="aba selecionado" id="sobre-mim">
-            <img src="./src/img/sobre.gif" alt="ícone de sobre mim" />
-          </li>
-          <li class="aba" id="minhas-redes">
-            <img src="./src/img/coracao.gif" alt="ícone de redes sociais" />
-          </li>
-        </ul>
-
-        <div class="informacoes-abas">
-          <div class="informacao selecionado" id="informacao-sobre-mim">
-            <h3 class="sub-titulo">Sobre</h3>
-
-            <div class="descricao">
-              <p>
-                Olá! meu nome é Vinícius
-              
-              </p>
-              <br />
-
-              <p>
-                Sou estudante de Engenharia da Computação na UnP e atualmente sou estagiário de TI no Sicoob Credimepi, onde estou adquirindo experiência prática na área. Tenho grande afinidade com a tecnologia e, desde que fiz um curso técnico de informática, me apaixonei pelo desenvolvimento de sistemas. Atualmente, estudo Java e me dedico a aprender mais sobre bancos de dados, APIs e lógica de negócios.
-                Estou sempre em busca de novos desafios e oportunidades para continuar aprimorando minhas habilidades e expandindo meu conhecimento na área de tecnologia.
-              </p>
-            </div>
-          </div>
-
-          <div class="informacao" id="informacao-minhas-redes">
-            <h3 class="sub-titulo">Minhas redes</h3>
-
-            <ul class="redes-sociais">
-              <li>
-                <a
-                  href="./src/img/pro"
-                  target="_blank"
-                  class="curriculo"
-                  >Currículo</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://linkedin.com/in/lvifonseca/"
-                  class="linkedin"
-                  target="_blank"
-                  >LinkedIn</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://github.com/LV1n1"
-                  target="_blank"
-                  class="github"
-                  >GitHub</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </main>
-
-    <script src="./src/js/script.js"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111e28"><meta name="description" content="Portfólio de Luiz Vinícius Fonseca, assistente de TI e estudante de Engenharia da Computação. Projetos, tecnologias e currículo.">
+<title>Luiz Vinícius Fonseca — Estação de trabalho</title>
+<style>
+:root{color-scheme:dark;--bg:#0d161f;--panel:#14232d;--border:#324751;--text:#e9efed;--muted:#a9baba;--accent:#a1d9b9;--warm:#e5c18a;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);min-height:100vh}body:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,#0d161f15,#0d161fd9 75%,#0d161f),url("./src/img/estacao-noturna.svg") center top/cover no-repeat;opacity:.35;z-index:-1}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid var(--warm);outline-offset:4px}.shell{max-width:1050px;margin:auto;padding:0 24px 36px}.topbar{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:16px}.brand{font:700 13px var(--mono);letter-spacing:.12em;color:var(--accent)}.brand:before{content:"";display:inline-block;width:8px;height:8px;background:var(--accent);margin-right:9px;box-shadow:0 0 12px #a1d9b966}.topbar small{font:11px var(--mono);color:var(--muted)}.hero{border:1px solid var(--border);background:#14232de8;border-radius:14px;overflow:hidden;box-shadow:0 24px 70px #060a1166}.scene{position:relative;aspect-ratio:16/6;overflow:hidden;background:#253746}.scene img{width:100%;height:100%;object-fit:cover;object-position:center 65%;image-rendering:pixelated;display:block}.scene:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#14232d8c,transparent 40%);pointer-events:none}.scene-label{position:absolute;top:13px;left:15px;font:10px var(--mono);letter-spacing:.15em;background:#101c27df;border:1px solid #61716d;padding:6px 10px;color:#c6ded2;z-index:1}.identity{position:relative;display:grid;grid-template-columns:96px 1fr auto;gap:22px;align-items:center;padding:0 30px 28px;margin-top:-22px}.avatar{width:96px;height:96px;object-fit:cover;border:4px solid #14232d;border-radius:12px;background:#253746;z-index:1}.eyebrow{color:var(--accent);font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin:25px 0 6px}h1{font-size:clamp(26px,4.8vw,40px);letter-spacing:-.045em;line-height:1.12;margin:0}h2{font-size:25px;letter-spacing:-.03em;margin:0 0 10px}h3{font-size:17px;line-height:1.3;margin:12px 0 5px}.subtitle{margin:8px 0 0;color:var(--muted);font-size:14px}.cta{display:inline-flex;align-items:center;justify-content:center;padding:10px 17px;min-height:44px;background:var(--accent);color:#152d2a;border-radius:6px;font-weight:700;font-size:13px;white-space:nowrap}.cta:hover{background:#c8ead3;text-decoration:none}.nav{display:flex;gap:6px;overflow:auto;padding:0 18px;border-top:1px solid var(--border);background:#111f29}.nav a{padding:15px 14px 13px;color:var(--muted);font:600 13px var(--mono);border-bottom:2px solid transparent;white-space:nowrap}.nav a[aria-current="page"]{border-color:var(--accent);color:var(--accent)}.nav a:hover{color:var(--text);text-decoration:none}.pane{padding:30px;background:#14232dee;border:1px solid var(--border);border-radius:12px;margin-top:18px}.pane[hidden]{display:none}.intro{font-size:17px;max-width:760px;color:#d5e0dc}.muted{color:var(--muted)}.small{font-size:12px}.section-label{font:11px var(--mono);color:var(--accent);letter-spacing:.12em;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.info,.project{background:#101c25;border:1px solid var(--border);border-radius:8px;padding:18px}.info p{margin:4px 0;color:var(--muted);font-size:14px}.info h3{margin-top:0}.tech{margin:20px 0;padding:18px;background:#101c25;border:1px solid var(--border);border-radius:8px}.tech img{max-width:100%;height:auto;display:block;margin:10px 0 14px}.tech p{font-size:13px;color:var(--muted);margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.filters button{background:#101c25;border:1px solid var(--border);border-radius:6px;padding:7px 12px;color:var(--muted);font-size:12px}.filters button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}.project{display:flex;flex-direction:column;min-height:210px}.project[hidden]{display:none}.project-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.index{font:11px var(--mono);color:var(--muted)}.status{font:10px var(--mono);border:1px solid #48665d;color:var(--accent);padding:3px 7px;border-radius:4px}.status.dev{border-color:#796646;color:var(--warm)}.status.academic,.status.study{border-color:#506579;color:#b4c9e1}.project p{font-size:14px;color:var(--muted);margin:6px 0}.project .stack{font:11px/1.6 var(--mono);color:var(--accent);padding-bottom:12px}.project-link{font-size:13px;font-weight:600;margin-top:auto}.project .small{margin-top:auto}.contact{display:flex;gap:12px;flex-wrap:wrap}.contact a{flex:1;min-width:150px;padding:17px;background:#101c25;border:1px solid var(--border);border-radius:7px}.contact strong{display:block}.contact small{color:var(--muted)}footer{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font:11px var(--mono);padding:20px 0} @media(max-width:660px){.shell{padding:0 12px 24px}.topbar{padding:16px 2px}.scene{aspect-ratio:16/8}.identity{grid-template-columns:65px 1fr;padding:0 16px 18px;gap:12px;margin-top:-12px}.avatar{width:65px;height:65px}.identity .cta{grid-column:1/-1}.eyebrow{margin-top:16px;font-size:9px}.subtitle{font-size:12px}.nav{padding:0 6px}.nav a{padding:13px 10px}.pane{padding:20px 16px}.grid{grid-template-columns:1fr}.scene-label{font-size:9px}footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body:before,.scene img{background-image:none}.scene img{image-rendering:pixelated}}
+</style>
+</head><body>
+<div class="shell">
+<header class="topbar"><a class="brand" href="#inicio">LV1N1 / DEV STATION</a><small>PORTFÓLIO PESSOAL · 2026</small></header>
+<main>
+<section class="hero" aria-label="Apresentação">
+<div class="scene"><span class="scene-label">01 / ESTAÇÃO NOTURNA</span><img src="./src/img/estacao-noturna.svg" alt="Refúgio noturno em pixel art: computadores, um pequeno vigilante, cachorro, bola e Pokémon"></div>
+<div class="identity"><img class="avatar" src="./src/img/file.jpg" alt="Foto de perfil de Luiz Vinícius"><div><p class="eyebrow">IT SUPPORT / SOFTWARE DEVELOPMENT</p><h1>Luiz Vinícius Fonseca</h1><p class="subtitle">Assistente de TI · Engenharia da Computação</p></div><a class="cta" href="./curriculo.html">Ver currículo ↗</a></div>
+<nav class="nav" aria-label="Seções do portfólio"><a href="#inicio" aria-current="page">01 Sobre</a><a href="#tecnologias">02 Tecnologias</a><a href="#projetos">03 Projetos</a><a href="#contato">04 Contato</a></nav>
+</section>
+<section class="pane" id="inicio"><p class="section-label">/ SOBRE MIM</p><h2>Da bancada ao código.</h2><p class="intro">Sou assistente de TI no Sicoob Credimepi e estudante de Engenharia da Computação na UnP. Gosto de resolver problemas, automatizar rotinas e transformar ideias em aplicações reais — de sistemas web a projetos com inteligência artificial.</p><div class="grid"><article class="info"><h3>Experiência</h3><p>Assistente de TI · Sicoob Credimepi</p><p>2025 – atual</p><p>Suporte técnico, redes, sistemas corporativos e automação.</p><p>Estagiário de TI · 2024–2025</p></article><article class="info"><h3>Formação</h3><p>Engenharia da Computação · UnP</p><p>Em andamento</p><p>Técnico em Informática · Grau Técnico, 2021–2023.</p></article></div><p class="muted small">Fora do trabalho: jogos, Pokémon, futebol, computadores e cachorros.</p></section>
+<section class="pane" id="tecnologias"><p class="section-label">/ STACK</p><h2>Minha caixa de ferramentas</h2><div class="tech"><h3>Desenvolvimento e ferramentas</h3><img src="https://skillicons.dev/icons?i=python,html,css,cs,mysql,sqlite,git,github,vscode,windows&amp;theme=dark&amp;perline=5" alt="Python, HTML, CSS, C#, MySQL, SQLite, Git, GitHub, VS Code e Windows"><p>Python · HTML · CSS · C# · SQL · MySQL · SQLite · Git · GitHub · VS Code · Windows</p></div><div class="tech"><h3>Estudos e experiências em projetos</h3><img src="https://skillicons.dev/icons?i=js,java,django,fastapi,supabase,docker,spring,arduino&amp;theme=dark&amp;perline=4" alt="JavaScript, Java, Django, FastAPI, Supabase, Docker, Spring e Arduino"><p>JavaScript · Java · Django · FastAPI · Supabase · Docker · Spring Boot · ESP32</p></div><div class="tech"><h3>Infraestrutura e suporte</h3><p>Windows · Service Desk · Hardware · TCP/IP · DNS · DHCP · VPN · VLAN · Impressoras · Diagnóstico de rede</p></div></section>
+<section class="pane" id="projetos"><p class="section-label">/ LABORATÓRIO</p><h2>Projetos e experimentos</h2><p class="muted">Ideias em desenvolvimento, protótipos e trabalhos acadêmicos.</p><div class="filters" aria-label="Filtrar projetos"><button data-filter="all" aria-pressed="true">Todos</button><button data-filter="dev" aria-pressed="false">Em desenvolvimento</button><button data-filter="mvp" aria-pressed="false">MVP / publicados</button><button data-filter="academic" aria-pressed="false">Acadêmicos</button><button data-filter="study" aria-pressed="false">Estudos</button></div><div class="grid" id="project-grid"><article class="project" data-category="dev"><div class="project-top"><span class="index">/ 01</span><span class="status dev">Em desenvolvimento</span></div><h3>Vigília AI</h3><p>Estúdio de produção audiovisual local com oito agentes de IA e um escritório virtual em pixel art.</p><p class="stack">Python · FastAPI · Godot · Ollama</p><a class="project-link" href="https://github.com/LV1n1/vigilia-ai-olimpo" target="_blank" rel="noopener noreferrer">Repositório ↗</a></article><article class="project" data-category="dev"><div class="project-top"><span class="index">/ 02</span><span class="status dev">Em desenvolvimento</span></div><h3>PetDex</h3><p>Aplicação para adoção, denúncias e pontos de apoio a animais reais, inspirada em uma Pokédex.</p><p class="stack">HTML · CSS · JS · Django</p><span class="muted small">Sem repositório público vinculado</span></article><article class="project" data-category="mvp"><div class="project-top"><span class="index">/ 03</span><span class="status mvp">MVP</span></div><h3>Meu Orçamento Inteligente</h3><p>Controle financeiro com autenticação, gráficos e inteligência artificial.</p><p class="stack">Python · FastAPI · SQLite · IA</p><a class="project-link" href="https://github.com/LV1n1/meu-orcamento-inteligente" target="_blank" rel="noopener noreferrer">Repositório ↗</a></article><article class="project" data-category="academic"><div class="project-top"><span class="index">/ 04</span><span class="status academic">Projeto acadêmico</span></div><h3>Sala Inteligente</h3><p>Monitoramento de ambiente e automação de dispositivos com sensores e interface web.</p><p class="stack">ESP32 · DS18B20 · LDR · PWM</p><span class="muted small">Sem repositório público vinculado</span></article><article class="project" data-category="academic"><div class="project-top"><span class="index">/ 05</span><span class="status academic">Projeto acadêmico</span></div><h3>Gestão de Academia</h3><p>Sistema de gerenciamento de alunos e rotinas de academia com banco de dados relacional.</p><p class="stack">C# · MySQL</p><span class="muted small">Sem repositório público vinculado</span></article><article class="project" data-category="dev"><div class="project-top"><span class="index">/ 06</span><span class="status dev">Projeto pessoal</span></div><h3>Vaga Pronta</h3><p>Ferramenta voltada à preparação profissional e organização da busca por vagas.</p><p class="stack">Aplicação web</p><a class="project-link" href="https://github.com/LV1n1/vaga-pronta" target="_blank" rel="noopener noreferrer">Repositório ↗</a></article><article class="project" data-category="study"><div class="project-top"><span class="index">/ 07</span><span class="status study">Estudos</span></div><h3>Java — estudos</h3><p>Exercícios de fundamentos e anatomia de classes na trilha de aprendizado Java.</p><p class="stack">Java · POO</p><a class="project-link" href="https://github.com/LV1n1/Java---basico---dio" target="_blank" rel="noopener noreferrer">Repositório ↗</a></article><article class="project" data-category="mvp"><div class="project-top"><span class="index">/ 08</span><span class="status mvp">Publicado</span></div><h3>Portfólio</h3><p>Vitrine pessoal responsiva com cenário pixel art, currículo e catálogo de projetos.</p><p class="stack">HTML · CSS · JavaScript</p><a class="project-link" href="https://github.com/LV1n1/Portfolio" target="_blank" rel="noopener noreferrer">Repositório ↗</a></article></div></section>
+<section class="pane" id="contato"><p class="section-label">/ CONEXÕES</p><h2>Vamos conversar?</h2><p class="muted">Conecte-se comigo ou conheça meu trabalho.</p><div class="contact"><a href="https://www.linkedin.com/in/lvifonseca/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn ↗</strong><small>Perfil profissional</small></a><a href="https://github.com/LV1n1" target="_blank" rel="noopener noreferrer"><strong>GitHub ↗</strong><small>Código e repositórios</small></a><a href="./curriculo.html"><strong>Currículo ↗</strong><small>Versão para leitura e PDF</small></a></div></section>
+</main><footer><span>© 2026 · Luiz Vinícius Fonseca</span><span>FEITO DE CÓDIGO &amp; PIXELS.</span></footer></div>
+<script>
+(function(){const nav=Array.from(document.querySelectorAll('.nav a'));const panes=Array.from(document.querySelectorAll('.pane'));function route(){const hash=location.hash.slice(1);const current=panes.some(p=>p.id===hash)?hash:'inicio';panes.forEach(p=>p.hidden=p.id!==current);nav.forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}window.addEventListener('hashchange',route);route();const buttons=Array.from(document.querySelectorAll('[data-filter]'));const cards=Array.from(document.querySelectorAll('[data-category]'));buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cards.forEach(c=>c.hidden=b.dataset.filter!=='all'&&c.dataset.category!==b.dataset.filter)}));})();
+</script>
+</body></html>
